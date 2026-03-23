@@ -7,6 +7,9 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileRenameUtility", "FileRe
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{99BED3AB-E1BA-45D7-B872-21AFBC7805BE}"
 	ProjectSection(SolutionItems) = preProject
+		Images\Figure1.png = Images\Figure1.png
+		Images\Figure2.png = Images\Figure2.png
+		Images\Figure3.png = Images\Figure3.png
 		FileRenameUtility.vsd = FileRenameUtility.vsd
 		README.md = README.md
 	EndProjectSection
@@ -43,7 +46,7 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		VisualSVNWorkingCopyRoot = .
 		SolutionGuid = {4CAB1111-16FC-4E22-9634-F45B34932FB3}
+		VisualSVNWorkingCopyRoot = .
 	EndGlobalSection
 EndGlobal

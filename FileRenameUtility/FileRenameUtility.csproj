@@ -12,7 +12,7 @@
     <AssemblyName>FileRenameUtility</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
-    <SignAssembly>true</SignAssembly>
+    <SignAssembly>false</SignAssembly>
     <AssemblyOriginatorKeyFile>
     </AssemblyOriginatorKeyFile>
     <ManifestCertificateThumbprint>41E56BEF665205BF1C40C860D34170BC3CA1CEA5</ManifestCertificateThumbprint>
